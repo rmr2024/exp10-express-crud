@@ -1,6 +1,10 @@
 const express = require("express");
 const app = express();
 app.use(express.json());
+app.get("/", (req, res) => {
+  res.send(`<html><body><h1>Roll No: 24WH1A05T3 (h3)</h1><p>Welcome to exp10-express-crud.</p></body></html>`);
+});
+
 
 let students = [
   { id: 1, name: "Aditi Sharma", email: "aditi@example.com" },
